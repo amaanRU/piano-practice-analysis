@@ -1,0 +1,37 @@
+Date,Title of Piece,Length of Practice (Minutes),"RH, LH, or HT",Difficulty that day (1-10),Flow that day (1-10),Mood before practice,Mood after practice,Section Practiced,Mistake count,Tempo Target,Tempo Achieved
+2025-11-05,Nocturne Op. 9 No. 2,50,RH ,8,5,tired,better,Measures 1-16,26,quarter,quarter
+2025-11-06,Nocturne Op. 9 No. 2,55,RH,8,5,neutral,good,Measures 1-32,25,quarter,quarter
+2025-11-07,Nocturne Op. 9 No. 2,55,LH,8,6,neutral,improved,"Measures 17-32, 24",24,quarter,quarter
+2025-11-08,Nocturne Op. 9 No. 2,60,LH,8,6,focused,happy,"Measures 33-48, 22",22,quarter,half
+2025-11-09,Nocturne Op. 9 No. 2,60,HT,9,5,anxious,better,Middle section,23,quarter,half
+2025-11-10,Nocturne Op. 9 No. 2,65,HT,9,6,focused,accomplished,Middle section,21,half,half
+2025-11-11,Nocturne Op. 9 No. 2,65,RH,9,6,neutral,refreshed,Ornament runs,20,half,half
+2025-11-12,Nocturne Op. 9 No. 2,70,LH,8,7,motivated,proud,Ending section,18,half,three-quarter
+2025-11-13,Nocturne Op. 9 No. 2,70,HT,8,7,focused,proud,Full run (slow),17,three-quarter,three-quarter
+2025-11-14,Nocturne Op. 9 No. 2,70,HT,7,7,confident,strong,Full run (near tempo),15,three-quarter,full
+2025-11-15,Arabesque No. 1,45,HT,8,6,tired,better,Measures 1–16,22,half,half
+2025-11-16,Arabesque No. 1,40,HT,8,6,neutral,satisfied,Measures 17–32,20,half,half
+2025-11-17,Arabesque No. 1,50,HT,8,5,neutral,refreshed,Measures 33–48,18,half,half
+2025-11-18,Arabesque No. 1,55,HT,8,6,focused,productive,Measures 49–64,17,half,half
+2025-11-19,Arabesque No. 1,60,HT,7,7,motivated,happy,Full slow run,16,half,half
+2025-11-20,Arabesque No. 1,45,HT,7,7,tired,better,Measures 1–16,15,half,half
+2025-11-21,Arabesque No. 1,45,HT,7,6,neutral,improved,Measures 17–32,15,half,half
+2025-11-22,Arabesque No. 1,50,HT,7,6,focused,good,Measures 33–48,14,half,half
+2025-11-23,Arabesque No. 1,40,HT,7,6,neutral,better,Measures 49–64,13,three-quarter,three-quarter
+2025-11-24,Arabesque No. 1,50,HT,7,7,motivated,proud,Tricky arpeggios (m. 45–52),12,three-quarter,three-quarter
+2025-11-25,Arabesque No. 1,55,HT,7,7,focused,strong,Full slow run,12,three-quarter,three-quarter
+2025-11-26,Arabesque No. 1,60,HT,7,7,motivated,accomplished,Sections at half tempo,11,three-quarter,three-quarter
+2025-11-27,Arabesque No. 1,65,HT,6,8,focused,happy,Full piece run (95% tempo),9,full,full
+2025-11-28,Fantaisie Impromptu,70,RH,5,8,motivated,accomplished,Measures 1–12 (RH slow),14,quarter,quarter
+2025-11-29,Fantaisie Impromptu,75,LH,5,7,neutral,satisfied,Measures 1–12 (LH slow),12,quarter,quarter
+2025-11-30,Fantaisie Impromptu,60,RH,4,6,neutral,refreshed,"Measures 1–12 (HS, near tempo)",8,half,half
+2025-12-01,Fantaisie Impromptu,55,LH,4,5,focused,good,"Measures 1–12 (HS, full tempo)",6,full,full
+2025-12-02,Fantaisie Impromptu,50,HT,9,5,motivated,improving,Hands together (quarter tempo),20,quarter,quarter
+2025-12-03,Fantaisie Impromptu,45,HT,8,6,focused,good,Hands together (80% tempo),12,eight-tenths,eight-tenths
+2025-12-04,Fantaisie Impromptu,50,HT,9,5,focused,improving,Hands together (slow),18,three-quarter,three-quarter
+2025-12-05,Fantaisie Impromptu,55,HT,9,6,neutral,good,Hands together (half tempo),16,three-quarter,three-quarter
+2025-12-06,Fantaisie Impromptu,60,HT,9,6,motivated,accomplished,Hands together (70% tempo),15,full,three-quarter
+2025-12-07,Fantaisie Impromptu,60,HT,8,7,focused,proud,Full run (80% tempo),13,full,eight-tenths
+2025-12-08,Fantaisie Impromptu,65,HT,8,7,focused,proud,Full run (near tempo),12,full,eight-tenths
+2025-12-09,Fantaisie Impromptu,70,HT,8,7,motivated,proud,Full run (near tempo),11,full,full
+2025-12-10,Fantaisie Impromptu,75,HT,8,8,confident,strong,Full run (performance run),10,full,full
